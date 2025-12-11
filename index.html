@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="./style/style.css">
+    <script src="./script/script.js" defer></script>
+</head>
+<body>
+    <div class="container">
+        <h1>JavaScript</h1>
+
+        <input class="form-control" id="nevInput" type="text" placeholder="Írj be egy nevet">
+        <button class="btn btn-primary" id="hozzaad">Hozzáadás</button>
+        <ul id="lista"></ul>
+
+
+        <p id="paritas">dsfdsf</p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Odio, est.</p>
+    </div>
+
+    <!-- <script>
+        console.log("Helló JavaScript!")
+        console.error("Helló JavaScript!")
+        console.info("Helló JavaScript!")
+        console.warn("Helló JavaScript!")
+        console.time()
+        for (let index = 0; index < 1000000; index++) {
+            
+            
+        }
+        
+        console.timeEnd()
+
+        let nev='Anna'
+        let varos="Szeged"
+        let eletkor=21
+        let ev="21"
+        console.log(nev, typeof(nev))
+        console.log(nev+" "+typeof(nev))
+        console.log(eletkor+" "+typeof(eletkor))
+        
+        if (eletkor==ev) console.log("Egyenlőek!")
+        else console.log("Nem egyenlő!")
+
+
+  
+
+        // if (szam) console.log("igaz")
+        // else console.log("hamis")
+
+        console.log(`Szia ${nev} vagyok, ${eletkor} eves, ${varos} élek. `)
+    
+        let elso=Number(prompt("Add meg az első számot:"))
+        let masodik=Number(prompt("Add meg az második számot:"))
+        console.log("Összeg:",elso+masodik)
+
+         let szam=Number(prompt("Add meg a páros/páratlan számot:"))
+
+         if (szam%2) console.log("Páratlan")
+         else console.log("Páros")
+
+         console.log(szam%2?"Páratlan":"Páros")
+         let pari= document.getElementById("paritas")
+         if (pari){
+            // pari.style.backgroundColor="red"
+            pari.innerText=`<hr>${szam%2?"Páratlan":"Páros"}<hr>`
+         }
+
+         document.body.innerHTML+="<button>Gomb</button>"
+
+         let gomb = document.createElement("button")
+
+         gomb.innerHTML="Nyomj meg!"
+         document.body.appendChild(gomb)
+
+         gomb.onclick= ()=>{
+            document.body.style.backgroundColor='yellow'
+         }
+
+         function alma(){
+            document.body.style.color="green"
+         }
+
+         gomb.addEventListener("click",alma)
+
+         let adatok=[
+         {id:1, etel:"Pizza", cim:"1111 Bp. Kiss u 5.", ar:1200},
+         {id:2, etel:"Mákos tészta", cim:"1111 Bp. Kispest 1.", ar:2400},
+         {id:3, etel:"Pizza", cim:"1111 Bp. Kiss u 5.", ar:1200},
+         ]
+         adatok[100]={id:100, etel:"Mákos tészta", cim:"1111 Bp. Kispest 1.", ar:2400}
+         
+         for (let i = 0; i < adatok.length; i++) {
+            const element = adatok[i];
+            console.log(element)
+         }
+         console.log("ForOF")
+         for (const element of adatok) {
+            console.log(element)
+         }
+         console.log("ForIn")
+         for (const key in adatok[0]) {
+             
+            console.log(key)
+            const element = adatok[0][key];
+            console.log(element)
+            
+         }
+
+
+         for (const skey in adatok) {
+            const sor = adatok[skey];
+            let row = document.createElement("div")
+            row.className="row"
+
+            for (const key in sor){
+                 const oszlop = sor[key];
+                 let col = document.createElement("div")
+                 col.className="col"
+                 col.innerHTML=oszlop
+                 row.appendChild(col)
+            }
+            document.getElementsByClassName("container")[0].appendChild(row)
+         }
+    </script> -->
+</body>
+</html>
